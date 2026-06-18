@@ -96,7 +96,7 @@ class MCPAuth:
 
 ## 📖 Padrões de Design
 
-### Ombudsier Pattern
+### Ombudsier Pattern (Validação)
 ```python
 class MCPClient:
     def __init__(self, server_url: str):
@@ -173,9 +173,20 @@ class MPMiddleware:
 
 ## 📚 Recursos Adicionais
 
+### Protocolo Oficial
 - [MCP Protocol Docs](https://github.com/modelcontextprotocol/mcp)
-- [Best Practices para MCP Servers](https://www.mcp.org/)
+
+### Best Practices para MCP Servers
+- [Best Practices for MCP Servers](https://www.mcp.org/)
+
+### Python MCP Libraries
 - [Python MCP Libraries](https://github.com/orgs/python-mcp/repositories)
+
+### AI Software Development
+- [AI Software Development Patterns](https://github.com/orgs/python-mcp/repositories?tab=overview#ai-software-development-patterns)
+
+### MCP AI Integration
+- [MCP for AI Development](https://github.com/modelcontextprotocol/mcp?tab=readme-file&search=mcp%20ai)
 
 ---
 
